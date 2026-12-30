@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8fd;color:#11294b;font:16px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(1050px,92%);margin:auto}
+a{color:#194ebc}
+:focus-visible{outline:3px solid #2969db;outline-offset:3px;border-radius:6px}
+header{background:#fff;border-bottom:1px solid #dce5f1}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;font-size:14px}
+.brand{font-size:19px;font-weight:800;text-decoration:none;white-space:nowrap}
+main{padding:32px 0 64px}
+h1,h2,h3{line-height:1.35;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(26px,4vw,38px)}
+h2{font-size:20px;margin:40px 0 12px}
+h3{font-size:19px}
+p{margin:8px 0;color:#495c77}
+.today{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,40px);align-items:center;background:#0d2f74;color:#fff;border-radius:18px;padding:clamp(18px,3vw,32px);margin-top:28px;text-decoration:none}
+.today p{color:#dbe7ff}
+.today img{width:100%;display:block;border-radius:8px}
+.today.noimg{grid-template-columns:1fr}
+.today h3{font-size:clamp(22px,3vw,30px);margin-top:6px}
+.meta{font-size:14px;font-weight:700;color:#4a6a9e}
+.today .meta{color:#a9c6ff}
+.btn{display:inline-block;background:#2056ce;color:#fff;font:inherit;font-weight:700;padding:10px 18px;border-radius:10px;border:0;text-decoration:none;cursor:pointer}
+.today .btn{background:#fff;color:#0d2f74;margin-top:10px}
+input{width:100%;padding:12px 14px;font:inherit;color:inherit;background:#fff;border:1px solid #aabbd4;border-radius:10px;margin-top:28px}
+ul{list-style:none;margin:0;padding:0;background:#fff;border:1px solid #dbe4f3;border-radius:14px;overflow:hidden}
+li+li{border-top:1px solid #e4ebf5}
+.row{display:grid;grid-template-columns:110px 1fr auto;gap:16px;align-items:center;padding:18px 22px;color:inherit;text-decoration:none}
+.row:hover{background:#edf4ff}
+.row:focus-visible{outline-offset:-3px}
+.row p{margin:2px 0 0;font-size:15px}
+.go{color:#194ebc;font-weight:700;font-size:15px;white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 24px}
+.slide{display:block;width:100%;height:auto;background:#fff;border:1px solid #dbe4f3;border-radius:10px;margin-bottom:18px}
+@media(max-width:640px){
+  .today{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr auto;gap:2px 12px;padding:16px 18px}
+  .row .meta{grid-column:1/-1}
+}
+@media print{header,.bar{display:none}}
